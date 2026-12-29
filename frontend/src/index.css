@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f6f3;
+  --color-ink: #14211d;
+  --color-muted: #52625c;
+  --color-line: #cfd8d3;
+  --color-english: #2b45b8;
+  --color-urdu: #0b7552;
+  --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink font-sans antialiased; }
+:focus-visible { outline: 3px solid var(--color-english); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
